@@ -1,5 +1,3 @@
-# zip compress app
-
 import FreeSimpleGUI as sg
 from zip_creator import make_archive
 
@@ -28,3 +26,4 @@ while True:
     window["output"].update(value="Compression completed!")
 
 window.close()
+
